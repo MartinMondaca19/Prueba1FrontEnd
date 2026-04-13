@@ -1,0 +1,151 @@
+/* ====== RESET BÁSICO ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== ESTILO GENERAL ====== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f7;
+  color: #bb205b;
+  line-height: 1.6;
+}
+
+/* ====== HEADER / NAVBAR ====== */
+header {
+  background: linear-gradient(135deg, #183153, #245a97);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo-portafolio {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-portafolio img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  background-color: #ffffffe1;
+  padding: 4px;
+}
+
+.logo-portafolio h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.logo-portafolio p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #dbeafe;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(220, 17, 17, 0.18);
+}
+
+/* ====== MAIN ====== */
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.post {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.destacado {
+  background: linear-gradient(135deg, #245a97, #2f6fb3);
+  color: white;
+}
+
+.destacado h2,
+.destacado p {
+  color: white;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ae1d1d;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #ad1069;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .logo-portafolio {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .logo-portafolio h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+}
